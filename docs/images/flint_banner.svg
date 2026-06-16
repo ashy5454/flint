@@ -1,0 +1,34 @@
+<svg viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Flint — Turn raw thoughts into scheduled LinkedIn content</title>
+<rect width="900" height="220" fill="#0c0a08"/>
+<!-- spark particles left -->
+<circle cx="60" cy="95" r="2" fill="#f97316" opacity="0.9"/>
+<circle cx="80" cy="75" r="1.5" fill="#fb923c" opacity="0.7"/>
+<circle cx="45" cy="115" r="1" fill="#f97316" opacity="0.5"/>
+<circle cx="100" cy="60" r="1" fill="#fbbf24" opacity="0.6"/>
+<circle cx="35" cy="80" r="2.5" fill="#f97316" opacity="0.4"/>
+<circle cx="120" cy="90" r="1.5" fill="#fb923c" opacity="0.8"/>
+<circle cx="70" cy="50" r="1" fill="#fbbf24" opacity="0.5"/>
+<circle cx="90" cy="130" r="2" fill="#f97316" opacity="0.3"/>
+<!-- spark streak -->
+<line x1="30" y1="130" x2="185" y2="100" stroke="#f97316" stroke-width="1.5" opacity="0.3"/>
+<line x1="50" y1="145" x2="185" y2="108" stroke="#fb923c" stroke-width="1" opacity="0.2"/>
+<!-- spark particles right -->
+<circle cx="840" cy="95" r="2" fill="#f97316" opacity="0.9"/>
+<circle cx="820" cy="75" r="1.5" fill="#fb923c" opacity="0.7"/>
+<circle cx="855" cy="115" r="1" fill="#f97316" opacity="0.5"/>
+<circle cx="800" cy="60" r="1" fill="#fbbf24" opacity="0.6"/>
+<circle cx="865" cy="80" r="2.5" fill="#f97316" opacity="0.4"/>
+<circle cx="780" cy="90" r="1.5" fill="#fb923c" opacity="0.8"/>
+<circle cx="830" cy="50" r="1" fill="#fbbf24" opacity="0.5"/>
+<circle cx="810" cy="130" r="2" fill="#f97316" opacity="0.3"/>
+<line x1="870" y1="130" x2="715" y2="100" stroke="#f97316" stroke-width="1.5" opacity="0.3"/>
+<!-- wordmark -->
+<text x="450" y="112" fill="#fafaf9" font-size="72" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="-2">flint</text>
+<!-- accent underline -->
+<rect x="330" y="124" width="240" height="2.5" fill="#f97316" opacity="0.8"/>
+<!-- subtitle -->
+<text x="450" y="155" fill="#f97316" font-size="13" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="4">AGENTIC CONTENT OS</text>
+<!-- byline -->
+<text x="450" y="188" fill="#292524" font-size="11" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="2">BY YUDI LABS</text>
+</svg>

@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sam · Agentic Content OS — cyberpunk dark high-contrast */
+@layer base {
+    :root {
+        --background: 0 0% 0%;
+        --foreground: 0 0% 98%;
+        --card: 0 0% 3%;
+        --card-foreground: 0 0% 98%;
+        --popover: 0 0% 4%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 199 100% 50%; /* electric blue #00b3ff-ish */
+        --primary-foreground: 0 0% 0%;
+        --secondary: 0 0% 10%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 0 0% 8%;
+        --muted-foreground: 0 0% 62%;
+        --accent: 30 100% 50%; /* sharp orange #ff9900 */
+        --accent-foreground: 0 0% 0%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 0 0% 14%;
+        --input: 0 0% 10%;
+        --ring: 199 100% 50%;
+        --radius: 0;
+
+        --sam-blue: #00b3ff;
+        --sam-blue-dim: #0077b3;
+        --sam-orange: #ff9900;
+        --sam-bg: #000000;
+        --sam-surface: #050505;
+        --sam-surface-2: #0b0b0d;
+        --sam-border: #1d1d22;
+        --sam-text: #f3f4f6;
+        --sam-text-dim: #9ca3af;
+    }
+    .dark {
+        --background: 0 0% 0%;
+        --foreground: 0 0% 98%;
+        --card: 0 0% 3%;
+        --card-foreground: 0 0% 98%;
+        --popover: 0 0% 4%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 199 100% 50%;
+        --primary-foreground: 0 0% 0%;
+        --secondary: 0 0% 10%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 0 0% 8%;
+        --muted-foreground: 0 0% 62%;
+        --accent: 30 100% 50%;
+        --accent-foreground: 0 0% 0%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 0 0% 14%;
+        --input: 0 0% 10%;
+        --ring: 199 100% 50%;
+    }
+}
+
+html, body, #root {
+    background: #000;
+    color: var(--sam-text);
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: "Geist", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-feature-settings: "ss01", "ss02";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.mono { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; }
+.editorial { font-family: "Fraunces", Georgia, serif; font-optical-sizing: auto; }
+
+/* subtle scanline background */
+.sam-scanlines {
+    background-image:
+        linear-gradient(rgba(0, 179, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 179, 255, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+}
+
+/* oscilloscope waveform line */
+.sam-wave {
+    position: relative;
+}
+.sam-wave::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--sam-blue) 20%, var(--sam-blue) 80%, transparent);
+    opacity: 0.6;
+}
+
+/* glow button */
+.btn-sam-primary {
+    background: var(--sam-blue);
+    color: #000;
+    border: 1px solid var(--sam-blue);
+    transition: box-shadow 200ms ease, transform 200ms ease, background 200ms ease;
+}
+.btn-sam-primary:hover {
+    box-shadow: 0 0 0 2px rgba(0, 179, 255, 0.2), 0 0 24px rgba(0, 179, 255, 0.55);
+    transform: translateY(-1px);
+}
+.btn-sam-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-sam-ghost {
+    background: transparent;
+    color: var(--sam-text);
+    border: 1px solid var(--sam-border);
+    transition: all 180ms ease;
+}
+.btn-sam-ghost:hover {
+    border-color: var(--sam-blue);
+    color: var(--sam-blue);
+}
+
+.btn-sam-danger {
+    background: transparent;
+    color: #ff5c5c;
+    border: 1px solid #4a1d1d;
+    transition: all 180ms ease;
+}
+.btn-sam-danger:hover {
+    background: rgba(255, 92, 92, 0.08);
+    border-color: #ff5c5c;
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 10px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    border: 1px solid var(--sam-border);
+    color: var(--sam-text-dim);
+    background: #000;
+}
+.chip-blue { border-color: rgba(0, 179, 255, 0.4); color: var(--sam-blue); }
+.chip-orange { border-color: rgba(255, 153, 0, 0.4); color: var(--sam-orange); }
+.chip-green { border-color: rgba(16, 185, 129, 0.5); color: #10b981; }
+.chip-dim { color: #6b7280; }
+
+/* focus ring — orange like the vscode reference */
+*:focus-visible {
+    outline: 2px solid var(--sam-orange);
+    outline-offset: 2px;
+}
+
+/* sam chat bubble */
+.bubble-user {
+    background: #0a0f16;
+    border: 1px solid rgba(0, 179, 255, 0.35);
+    border-left: 2px solid var(--sam-blue);
+}
+.bubble-sam {
+    background: #050505;
+    border: 1px solid var(--sam-border);
+    border-left: 2px solid var(--sam-orange);
+}
+
+/* oscillation loading dots */
+@keyframes osc {
+    0%, 100% { transform: translateY(0) scaleY(1); opacity: 0.4; }
+    50% { transform: translateY(-6px) scaleY(1.4); opacity: 1; }
+}
+.osc-dot {
+    width: 6px; height: 6px; background: var(--sam-blue); border-radius: 50%;
+    display: inline-block; margin: 0 3px;
+    animation: osc 900ms ease-in-out infinite;
+}
+.osc-dot:nth-child(2) { animation-delay: 120ms; }
+.osc-dot:nth-child(3) { animation-delay: 240ms; }
+.osc-dot:nth-child(4) { animation-delay: 360ms; }
+.osc-dot:nth-child(5) { animation-delay: 480ms; }
+
+/* markdown in drafts */
+.prose-sam h1 { font-family: "Fraunces", serif; font-size: 1.75rem; font-weight: 700; margin: 1.25rem 0 0.75rem; color: #fff; }
+.prose-sam h2 { font-family: "Fraunces", serif; font-size: 1.35rem; font-weight: 600; margin: 1rem 0 0.5rem; color: #fff; }
+.prose-sam h3 { font-family: "Fraunces", serif; font-size: 1.1rem; font-weight: 600; margin: 0.75rem 0 0.4rem; color: #fff; }
+.prose-sam p { margin: 0.5rem 0; line-height: 1.7; color: #d1d5db; }
+.prose-sam ul, .prose-sam ol { padding-left: 1.25rem; margin: 0.5rem 0; color: #d1d5db; }
+.prose-sam li { margin: 0.25rem 0; }
+.prose-sam code { font-family: "JetBrains Mono", monospace; background: #0a0a0a; padding: 0 4px; border: 1px solid var(--sam-border); }
+.prose-sam blockquote { border-left: 2px solid var(--sam-blue); padding-left: 0.75rem; color: #9ca3af; margin: 0.5rem 0; }
+.prose-sam a { color: var(--sam-blue); text-decoration: underline; }
+
+/* scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb { background: #1d1d22; border: 2px solid #000; }
+::-webkit-scrollbar-thumb:hover { background: #2a2a32; }
+
+/* selection */
+::selection { background: var(--sam-blue); color: #000; }
+
+@layer base {
+    * { @apply border-border; }
+    body { @apply bg-background text-foreground; }
+}
